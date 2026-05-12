@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CS Portfolio: Intelligent Mouse Input Modeling and Adaptive Control</title>
+  <meta name="description" content="Student CS portfolio progress page" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="brand">글로벌공대인 | US 유학 / 취업 전문 컨설팅 서비스</p>
+      <p class="eyebrow">HIGH SCHOOL CS PORTFOLIO</p>
+
+      <h1 id="project-title"></h1>
+      <p id="subtitle" class="subtitle"></p>
+
+      <div class="profile-grid">
+        <div class="profile-card">
+          <span>Student</span>
+          <strong id="student-name"></strong>
+        </div>
+        <div class="profile-card">
+          <span>Background</span>
+          <strong id="background"></strong>
+        </div>
+        <div class="profile-card">
+          <span>Level</span>
+          <strong id="level"></strong>
+        </div>
+        <div class="profile-card">
+          <span>Format</span>
+          <strong id="format"></strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>Overview</h2>
+        <p><span id="completed-count">0</span> / <span id="total-count">15</span> Sessions</p>
+      </div>
+      <div id="session-tabs" class="tabs"></div>
+      <div class="progress-bar-section">
+        <span class="progress-label">Progress</span>
+        <div class="progress-bar-track">
+          <div id="progress-bar-fill" class="progress-bar-fill"></div>
+        </div>
+        <span class="progress-text"><span id="completed-count2">0</span> / <span id="total-count2">15</span> Sessions</span>
+      </div>
+    </section>
+
+    <section class="section two-col">
+      <div>
+        <h2>커리큘럼 설계 배경</h2>
+        <p id="rationale"></p>
+      </div>
+      <div class="info-table">
+        <div><span>시간 배분</span><strong id="time-plan"></strong></div>
+        <div><span>플랫폼</span><strong id="platform"></strong></div>
+        <div><span>산출물</span><strong id="deliverable"></strong></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Level Overview</h2>
+      <div id="level-summary" class="level-summary"></div>
+    </section>
+
+    <section class="section">
+      <h2>Progress</h2>
+      <div id="progress-list" class="progress-list"></div>
+    </section>
+
+    <footer>
+      <strong>글로벌공대인</strong>
+      <span>US 유학 / 취업 전문 컨설팅 서비스</span>
+      <small>© 2026. All rights reserved.</small>
+    </footer>
+  </main>
+
+  <script src="./data.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
