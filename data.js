@@ -2,7 +2,7 @@
 const PORTFOLIO_DATA = {
   projectTitle: "Intelligent Mouse Input Modeling and Adaptive Control",
   subtitle: "게임 아이디어에서 시작한 AI · HCI · Signal Processing 포트폴리오",
-  studentName: "한샘 학생",
+  studentName: "한xx ",
   background: "고등학교 2-3학년 → Computer Science & Engineering (CSE) 대입 준비",
   level: "Level 1 (Beginner) → Level 2 (Intermediate) → Level 3 (Advanced)",
   format: "15 Sessions Research Portfolio Program",
